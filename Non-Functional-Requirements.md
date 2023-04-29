@@ -1,4 +1,4 @@
-# NON-FUNCTIONAL REQUIREMENTS
+# Non Functional Requirements
 
 1. The association's logo should appear.
 
