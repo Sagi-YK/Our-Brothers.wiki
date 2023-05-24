@@ -1,7 +1,7 @@
 | **RISK**  | **DESCRIPTION** | **LIKELIHOOD** | **IMPACT** | **RISK LEVEL** | **STEPS TO REDUCE THE RISK** |  
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  Project timeline | Risk of not meeting the two and a half month deadline | Medium  | High  | High  | 1. Break down the project into smaller tasks and set realistic milestones. 2. Regularly track progress and adjust resources if necessary to meet the timeline. |
-| Scalability  | Difficulty in handling a large user base of approximately 100,000  | Medium  | High  | High  | 1. Use scalable infrastructure and database solutions. 2. |
+| Scalability  | Difficulty in handling a large user base of approximately 100,000  | Medium  | High  | High  | 1. Use scalable infrastructure and database solutions. |
 | User registration  | Issues with adding new users and managing user data  | Medium  | Medium  | Medium  | 1. Use the firebase authentication to ensore that the user is a register user.  |
 | Push notification  | Failure or delay in sending push notifications  | Medium  | Medium  | Medium  | 1. Use the firebase notification service. 2. Perform testing and monitoring to ensure timely and successful delivery of push notifications. |
 | Compatibility  | Compatibility issues with different devices  | Medium  | Low | Low | 1. Test the application on various devices and platforms to identify and address compatibility issues. |
