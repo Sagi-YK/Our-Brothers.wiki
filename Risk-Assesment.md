@@ -5,6 +5,5 @@
 | User registration  | Issues with adding new users and managing user data  | Medium  | Medium  | Medium  | 1. Use the firebase authentication to ensore that the user is a register user.  |
 | Push notification  | Failure or delay in sending push notifications  | Medium  | Medium  | Medium  | 1. Use the firebase notification service. 2. Perform testing and monitoring to ensure timely and successful delivery of push notifications. |
 | Compatibility  | Compatibility issues with different devices  | Medium  | Low | Low | 1. Test the application on various devices and platforms to identify and address compatibility issues. |
-| Compatibility  | Compatibility issues with different devices  | Medium  | Low | Low | 1. Test the application on various devices and platforms to identify and address compatibility issues. |
 | Security | Vulnerabilities in the application's security  | Medium  | High | High | 1. Use the firebase authentication to ensore that the user is a register user. 2. Implement security best practices, such as input validation and secure coding. |
 | Performance | Poor performance or slow response times  | Low | Medium | Medium |1. Optimize code and use efficient algorithms.2. Conduct performance testing and optimization iterations. |
