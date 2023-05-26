@@ -8,5 +8,5 @@
 | Password Strength Test| Checking the strength of the password | User creates a password| 1. Navigate to registration screen.2. Fill in required fields with weak password.3. Submit registration form.4. Verify password strength warning.| Weak or easily guessable passwords| User receives a password strength warning.| -------------- |----------|
 | Email Validation Test| Checking the correctness of an email address  | User enters invalid email| 1. Navigate to registration screen.2. Fill in required fields with invalid email.3. Submit registration form.4. Verify appropriate email validation error.| Invalid email formats| User receives error message for invalid email.| ------------- | pass |
 | Forgot Password Test| User has forgotten password |------------- | 1. User navigates to the forgot password screen.2. User clicks the password reset link.3.The user receives a password 4. User tries to log in with the new password| ----------| User is able to log in successfully. |The password has been changed in the database | pass| 
-
+| registration twice Test| A user registered for the event is trying to register again |User is logged in | --------------| ----------| ---------------------|------------- | pass| 
 
