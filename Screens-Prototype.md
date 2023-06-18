@@ -12,7 +12,6 @@
 
 ![6](https://github.com/Sagi-YK/Our-Brothers/assets/109212225/361d87bc-1777-4e60-9a1f-18e94c6d814e)
 
-![7](https://github.com/Sagi-YK/Our-Brothers/assets/109212225/acb9d71e-7929-482a-87a6-e55dab10f905)
 
 ![8](https://github.com/Sagi-YK/Our-Brothers/assets/109212225/c6c1d8f3-d525-49f3-87b7-aa08f11ed36e)
 
